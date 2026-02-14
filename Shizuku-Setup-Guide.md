@@ -279,3 +279,6 @@ https://termux.dev
 # 🙌 Acknowledgments
 
 Thanks to the developers and maintainers of Shizuku and Termux for enabling powerful Android automation workflows
+
+# 🫂 Credits 
+@jairjacom
