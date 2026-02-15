@@ -225,5 +225,4 @@ Improvements, corrections, and additional signing workflows are welcome. Feel fr
 Thanks to the Android signing community.
 
 # 🤝 Credits
-## Credits
-Special thanks to [jairjacom](https://github.com/jairjacom) for their help!
+Special thanks to [jairjacom](https://github.com/jairjacom) for their help! And providing guide steps . 
